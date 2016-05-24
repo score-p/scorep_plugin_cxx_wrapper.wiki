@@ -44,3 +44,5 @@ name of the `.so` library for your plugin, e.g., `libmy_first_plugin.so` matches
 ```c++
 SCOREP_METRIC_PLUGIN_CLASS(my_first_plugin, "my_first")
 ```
+
+The plugin name determines the output added, when a message is [[logged|Logging]] and the prefix for [[environment variables|Environment]].
