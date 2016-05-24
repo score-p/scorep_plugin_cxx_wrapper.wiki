@@ -27,7 +27,6 @@ These policies are mutually exclusive.
 
 These policies are auxiliary policies. None of them are required, however they may provide useful additions depending on the plugin.
 
-* [[initialize]]
 * [[object_id]]
 * [[post_mortem]]
 * [[scorep_clock]]
