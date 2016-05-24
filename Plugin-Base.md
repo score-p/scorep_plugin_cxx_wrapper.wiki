@@ -20,7 +20,7 @@ This will be checked with the help of several `static_assert`.
 
 The following methods are required from the base class:
 
-* `std::vector<scorep::plugin::metric_property> get_event_info(const std::string&);`
+* `std::vector<scorep::plugin::metric_property> get_event_info(const std::string&)`
 * `int32_t add_counter(const std::string&)`
 
 ## Lifetime handling
