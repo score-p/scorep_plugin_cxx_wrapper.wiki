@@ -1,4 +1,3 @@
-# Policies
 
 The policies influence the type and behaviour of the plugin.
 
