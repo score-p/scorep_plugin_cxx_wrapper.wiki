@@ -37,7 +37,7 @@ Then you have to define the - for your set of policies required - member functio
 class.
 
 Finally, you insert the following macro at the bottom of your file. The first argument is again
-your plugin class and the second argument is a name for the plugin. The name should match the
+your plugin class and the second argument is the plugin name (See [[Environment]]). The name should match the
 name of the `.so` library for your plugin, e.g., `libmy_first_plugin.so` matches to
 `my_first`.
 
