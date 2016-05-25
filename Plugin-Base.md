@@ -15,7 +15,7 @@ Most policies requires the plugin class to define a specific set of methods with
 For details, refer to the appropriate [[policy|Policies]].
 This will be checked with the help of several `static_assert`.
 
-### Required methods
+## Required methods
 
 The following methods are required from the base class:
 
