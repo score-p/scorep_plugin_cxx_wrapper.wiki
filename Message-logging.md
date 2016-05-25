@@ -1,4 +1,3 @@
-# Logging 
 
 The wrapper provides an easily usable logging interface. The interface can log string messages with a given severity.
 Log output can be filtered by severity.
