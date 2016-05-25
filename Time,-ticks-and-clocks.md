@@ -1,4 +1,3 @@
-# Time, ticks and clocks
 
 The wrapper has a small, `std::chrono` like library for clock handling.
 
