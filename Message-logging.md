@@ -16,7 +16,7 @@ There are six different severity levels; In descending order, these are:
 
 ## Filter by severity
 
-Any logged messages will be filtered by their severity. The level of severity needed to show a message is read from the [[Environment]] using the variable `SCOREP_PLUGIN_${plugin_name}_VERBOSE`. If this variable is not set, the required severity is set to `WARN`. If the variable is set, its content is read for a valid severity level. If that fails, the required severity is set to `INFO`.
+Any logged messages will be filtered by their severity. The level of severity needed to show a message is read from the [[Environment]] using the expanded variable `VERBOSE`. If this variable is not set, the required severity is set to `WARN`. If the variable is set, its content is read for a valid severity level. If that fails, the required severity is set to `INFO`.
 
 ## Create a logging output
 
