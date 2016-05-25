@@ -1,4 +1,3 @@
-# Plugin base
 
 The class template `scorep::plugin::base` is the parent class for all plugins written with the C++ wrapper.
 
