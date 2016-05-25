@@ -1,14 +1,14 @@
 # Score-P Plugin C++ wrapper
 
 
-### Prerequisites
+## Prerequisites
 
 To compile this wrapper and thus your plugin, you need:
 
 *   a C++14 compiler
 *   Score-P
 
-### Build settings
+## Build settings
 
 The whole wrapper makes heavily use of C++14 features, so you'll need to set the used standard to
 `-std=c++14`.
@@ -16,7 +16,7 @@ The whole wrapper makes heavily use of C++14 features, so you'll need to set the
 As the wrapper is header-only, you have to add the folder `include` to the include path of your
 plugin, but you don't need special linker settings.
 
-### Getting started
+## Getting started
 
 In order to write a simple plugin with the wrapper, you have to:
 
