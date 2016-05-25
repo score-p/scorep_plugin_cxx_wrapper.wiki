@@ -12,6 +12,7 @@
   - [[post_mortem]]
   - [[scorep_clock]]
   - [[synchronize]]
+* [[ID Management|object_id]]
 * [[Message logging]]
 * [[Time, ticks and clocks]]
 * [[Environment]]
