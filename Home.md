@@ -1,4 +1,4 @@
-The *Score-P Plugin C++ wrapper* provides an interface to create metric plugins for the [Score-P](http://scorep.org) measurement environment. Such plugins allows to add arbitrary measurement and system data to traces of executions of instrumented applications.
+The **Score-P Plugin C++ wrapper** provides an interface to create metric plugins for the [Score-P](http://scorep.org) measurement environment. Such plugins allows to add arbitrary measurement and system data to traces of executions of instrumented applications.
 
 
 ## Prerequisites
