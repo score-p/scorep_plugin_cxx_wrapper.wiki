@@ -1,4 +1,3 @@
-## Environment
 
 In the namespace `scorep::environment` are some functions, which allows the access to some runtime environment settings.
 
