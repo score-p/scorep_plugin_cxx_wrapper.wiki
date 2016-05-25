@@ -13,5 +13,5 @@
   - [[scorep_clock]]
   - [[synchronize]]
 * [[Message logging]]
-* [[Clock timer|chrono]]
+* [[Time, ticks and clocks]]
 * [[Environment]]
