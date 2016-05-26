@@ -6,7 +6,7 @@ The difference between the [[sync]] policy and the [[sync_strict]] policy is, th
 
 ## Required methods
 
-### `bool get_optional_value(std::int32_t, Proxy& p)`
+### `void get_current_value(std::int32_t id, Proxy& p)`
 
 This function gets called at every enter and leave event.
 
