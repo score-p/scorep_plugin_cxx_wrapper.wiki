@@ -1,6 +1,6 @@
 The `async` policy is used to create asynchronous metrics. As the name suggests, such metrics are running asynchronous to the actual instrumented application, e.g., energy measurements on external devices.
 
-> This policy is mutually exclusive with the [[sync]] policy and the [[strictly_sync]] policy.
+> This policy is mutually exclusive with the [[sync]] policy and the [[sync_strict]] policy.
 
 > This policy conflicts with the [[synchronize]] policy.
 
