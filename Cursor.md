@@ -31,7 +31,11 @@ Writes (t,v) data point to the underlying data structure
 
 ### `void write(std::pair<chromo::ticks, T> p)`
 
-Convenience wrapper of `void write(chrono::ticks t, T v)` for pairs.
+Convenience method for `void write(chrono::ticks t, T v)` for pairs.
+
+### `Cursor& operator<<(std::pair<chromo::ticks, T> p)`
+
+Convenience method for `void write(chrono::ticks t, T v)` for pairs.
 
 ### `void store(chrono::ticks t, T v)`
 
