@@ -17,10 +17,19 @@ This will be checked with the help of several `static_assert`.
 
 ## Required methods
 
-### `std::vector<scorep::plugin::metric_property> get_event_info(const std::string&)`
+### `std::vector<scorep::plugin::metric_property> get_metric_info(const std::string& metric_parse)`
 
+This method is used to expand possible metric. The method should return a list of [[metric properties|metric_property]]. The idea here is, that `metric_parse` can contain wildcards or certain metrics imply the presence of other metrics. In such cases, you need to return more than one [[metric_property]].
 
-### `int32_t add_counter(const std::string& metric_name)`
+> Arguments:
+
+> * metric_parse - a string representing a possible set of metrics
+
+> Returns:
+
+> * vector<[[metric_property]]> -  a list of all identified metrics 
+
+### `int32_t add_metric(const std::string& metric_name)`
 
 Signifies, that the metric represented by the given name should be recorded on the executing thread.
 The return value is an unique identifier for the given metric.
