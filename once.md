@@ -1,4 +1,4 @@
-The `once` policy is used to set the run per property of an plugin. Plugins with this policy are only executed once, independently from the amount of involved host, processes, and threads.
+The `once` policy is used to set the run per property of a plugin. Plugins with this policy are only executed once, independently from the amount of involved host, processes, and threads.
 
 There is no guarantee, which process and thread this plugin will execute. However, usually this is the master thread of the process with rank 0.
 
