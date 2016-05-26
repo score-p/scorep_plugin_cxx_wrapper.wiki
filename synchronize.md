@@ -20,4 +20,4 @@ This policy doesn't provide any methods.
 ## See also
 
 * [[sync]]
-* [[strictly_sync]]
+* [[sync_strict]]
