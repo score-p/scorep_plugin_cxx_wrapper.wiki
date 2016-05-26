@@ -17,10 +17,21 @@ This will be checked with the help of several `static_assert`.
 
 ## Required methods
 
-The following methods are required from the base class:
+### `std::vector<scorep::plugin::metric_property> get_event_info(const std::string&)`
 
-* `std::vector<scorep::plugin::metric_property> get_event_info(const std::string&)`
-* `int32_t add_counter(const std::string&)`
+
+### `int32_t add_counter(const std::string& metric_name)`
+
+Signifies, that the metric represented by the given name should be recorded on the executing thread.
+The return value is an unique identifier for the given metric.
+
+> Arguments:
+
+> * metric_name - the name of the metric
+
+> Returns:
+
+> * int32 - the selected identifier
 
 ## Lifetime handling
 
