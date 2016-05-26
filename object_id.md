@@ -6,6 +6,10 @@ The `object_id` policy is used to improve the handling of id and event names.
 
 Signifies, that the metric represented by the given handle h should be recorded on the executing thread.
 
+> Arguments:
+
+> * h - the handle defined
+
 ### `void get_all_values(Handle& h, Cursor& c)`
 
 This function gets called in [[async]] plugins after the measurement was stopped, or after [[delta_t|post_mortem]] ticks.
