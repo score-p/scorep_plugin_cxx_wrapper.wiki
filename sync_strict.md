@@ -15,9 +15,6 @@ This function gets called at every enter and leave event.
 > * id - the id returned to Score-p in `get_event_info()` (See [[Base|Plugin Base]])
 > * p - the [[Proxy]] used to write data
 
-> Returns:
-
-> * bool - signifies, whether a value was written or not
 
 ## Provided methods
 
