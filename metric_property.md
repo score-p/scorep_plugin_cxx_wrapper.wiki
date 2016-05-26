@@ -1,11 +1,5 @@
 The `metric_property` is used to represent a single metric.
 
-## Usage
-
-```c++
-
-```
-
 ## Fields
 
 ### `std::string name`
