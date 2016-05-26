@@ -11,6 +11,8 @@ std::vector<std::pair<ticks, double>> my_data;
 for (auto& data : my_data)
 {
    c << data;
+   // or
+   c.write(data.first, data.second);
 }
 
 ```
