@@ -2,7 +2,7 @@ The `object_id` policy is used to improve the handling of id and event names.
 
 ## Required methods
 
-### `void add_counter(Handle& h)`
+### `void add_metric(Handle& h)`
 
 Signifies, that the metric represented by the given handle should be recorded on the executing thread.
 
@@ -44,7 +44,7 @@ This function gets called for [[sync_strict]] plugins at every enter and leave e
 
 ## Provided methods
 
-* `int32_t add_counter(const std::string&)`
+* `int32_t add_metric(const std::string&)`
 * `void get_all_values(std::int32_t id, Cursor& c)`
 * `void get_current_value(std::int32_t id, Proxy& p)`
 * `bool get_optional_value(std::int32_t id, Proxy& p)`
