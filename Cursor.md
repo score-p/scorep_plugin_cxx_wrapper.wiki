@@ -1,0 +1,50 @@
+The cursor is used to transport data from [[async]] plugins to Score-P.
+
+## Usage
+
+```c++
+
+Cursor& c;
+
+std::vector<std::pair<ticks, double>> my_data;
+
+for (auto& data : my_data)
+{
+   c << data;
+}
+
+```
+
+## Methods
+
+### `void resize(std::size_t new_size)`
+
+Resizes the underlaying vector to `new_size`.
+
+### `void write(chrono::ticks t, T v)`
+
+Writes (t,v) data point to the underlying data structure
+
+> Note:
+
+> In contrast to `void store(chrono::ticks t, T v)` it also checks, whether (t,v) is in the temporal range of the measurement and it calls `void resize(std::size_t)` if appropriate.
+
+### `void write(std::pair<chromo::ticks, T> p)`
+
+Convenience wrapper of `void write(chrono::ticks t, T v)` for pairs.
+
+### `void store(chrono::ticks t, T v)`
+
+Writes (t,v) datapoint *unchecked* to underlying data structure
+
+### `std::size_t capacity()`
+
+Returns to current number of data points, the underlying data structure can hold in total.
+
+### `std::size_t size()`
+
+Returns the amount of stored data points.
+
+### `bool in_range(scorep::chrono::ticks t)`
+
+Checks whether the given time point in ticks is in the temporal range of the measurement
