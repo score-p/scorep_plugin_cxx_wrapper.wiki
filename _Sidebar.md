@@ -3,7 +3,7 @@
 * [[List of all policies|Policies]]
   - [[async]]
   - [[sync]]
-  - [[strictly_sync]]
+  - [[sync_strict]]
   - [[once]]
   - [[per_host]]
   - [[per_process]]
