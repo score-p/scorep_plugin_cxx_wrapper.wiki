@@ -23,7 +23,7 @@ This method is used to expand possible metric. The method should return a list o
 
 > Arguments:
 
-> * metric_parse - a string representing a possible set of metrics
+> * `metric_parse` - a string representing a possible set of metrics
 
 > Returns:
 
