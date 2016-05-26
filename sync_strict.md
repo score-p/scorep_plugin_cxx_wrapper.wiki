@@ -12,7 +12,7 @@ This function gets called at every enter and leave event.
 
 > Arguments:
 
-> * id - the id returned to Score-p in `get_event_info()` (See [[Base|Plugin Base]])
+> * id - the id returned to Score-p in `add_counter()` (See [[Base|Plugin Base]])
 > * p - the [[Proxy]] used to write data
 
 
