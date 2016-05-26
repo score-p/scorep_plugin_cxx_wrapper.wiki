@@ -19,3 +19,7 @@ Writes v data to the underlying data structure
 ### `void store(T v)`
 
 Alias for `void write(T v)`
+
+### `operator bool()`
+
+Returns whether a values was written or not.
