@@ -1,5 +1,24 @@
 The `object_id` policy is used to improve the handling of id and event names.
 
+## Usage
+
+The `object_id` policy requires the type of the handle as a template parameter. But, every policy is already a class template. Therefore, you need to do some sort of partial instantiation. This is done with a using declaration.
+
+```c++
+class my_handle_type {
+    // ...
+};
+
+template <typename T, typename Policies>
+using my_object_id_policy = scorep::plugin::policy::object_id<my_handle_type, T, Policies>;
+```
+
+The new class template `my_object_id_policy` can now be used just like a normal policy.
+
+> Note:
+
+> The handle type **shall not** be convertible to `std::string` and `int32_t`
+
 ## Required methods
 
 ### `void add_metric(Handle& h)`
