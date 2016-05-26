@@ -31,11 +31,11 @@ Writes (t,v) data point to the underlying data structure
 
 > In contrast to `void store(chrono::ticks t, T v)` it also checks, whether (t,v) is in the temporal range of the measurement and it calls `void resize(std::size_t)` if appropriate.
 
-### `void write(std::pair<chromo::ticks, T> p)`
+### `void write(std::pair<chrono::ticks, T> p)`
 
 Convenience method for `void write(chrono::ticks t, T v)` for pairs.
 
-### `Cursor& operator<<(std::pair<chromo::ticks, T> p)`
+### `Cursor& operator<<(std::pair<chrono::ticks, T> p)`
 
 Convenience method for `void write(chrono::ticks t, T v)` for pairs.
 
