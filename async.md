@@ -31,7 +31,7 @@ This function gets called, after the measurement was stopped, or after [[delta_t
 
 > Arguments:
 
-> * id - the id returned to Score-p in `get_event_info()` (See [[Base|Plugin Base]])
+> * id - the id returned to Score-p in `add_counter()` (See [[Base|Plugin Base]])
 > * c - the [[Cursor]] used to write data
 
 ## Provided methods
