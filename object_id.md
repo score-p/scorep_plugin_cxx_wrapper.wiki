@@ -43,7 +43,7 @@ This function gets called for [[sync_strict]] plugins at every enter and leave e
 
 ## See also
 
-* [[base|Base Plugin]]
+* [[base|Plugin Base]]
 * [[async]]
 * [[sync]]
 * [[sync_strict]]
