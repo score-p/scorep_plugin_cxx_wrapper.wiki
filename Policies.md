@@ -10,7 +10,7 @@ These policies are mutually exclusive.
 
 * [[async]]
 * [[sync]]
-* [[strictly_sync]]
+* [[sync_strict]]
 
 ### run per
 
