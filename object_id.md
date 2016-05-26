@@ -4,7 +4,7 @@ The `object_id` policy is used to improve the handling of id and event names.
 
 ### `void add_counter(Handle& h)`
 
-Signifies, that the metric represented by the given handle h should be recorded on the executing thread.
+Signifies, that the metric represented by the given handle should be recorded on the executing thread.
 
 > Arguments:
 
