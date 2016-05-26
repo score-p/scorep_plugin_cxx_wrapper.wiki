@@ -1,12 +1,12 @@
 The `sync` policy is used to create synchronous metrics. As the name suggests, such metrics are running synchronous to the actual instrumented application, i.e., the plugin is asked at every enter and leave event for a metric value.
 
-The difference between the [[sync]] policy and the [[strictly_sync]] policy is, that the [[strictly_sync]] must provide a metric value, the [[sync]] can provide one.
+The difference between the [[sync]] policy and the [[sync_strict]] policy is, that the [[sync_strict]] must provide a metric value, the [[sync]] can provide one.
 
-> This policy is mutually exclusive with the [[async]] policy and the [[strictly_sync]] policy.
+> This policy is mutually exclusive with the [[async]] policy and the [[sync_strict]] policy.
 
 ## Required methods
 
-### `bool get_optional_value(std::int32_t, Proxy& p)`
+### `bool get_optional_value(std::int32_t id, Proxy& p)`
 
 This function gets called at every enter and leave event.
 
@@ -25,7 +25,7 @@ This policy doesn't provide any methods.
 
 ## See also
 
-* [[strictly_sync]]
+* [[sync_strict]]
 * [[synchronize]]
 * [[object_id]]
 * [[scorep_clock]]
