@@ -4,6 +4,8 @@ The `async` policy is used to create asynchronous metrics. As the name suggests,
 
 > This policy conflicts with the [[synchronize]] policy.
 
+> This policy requires the [[scorep_clock]] policy.
+
 ## Required methods
 
 ### `void start()`
