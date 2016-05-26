@@ -27,7 +27,7 @@ This method is used to expand possible metric. The method should return a list o
 
 > Returns:
 
-> * vector<[[metric_property]]> -  a list of all identified metrics 
+> * `vector<metric_property>` -  a list of all identified metrics 
 
 ### `int32_t add_metric(const std::string& metric_name)`
 
@@ -36,11 +36,11 @@ The return value is an unique identifier for the given metric.
 
 > Arguments:
 
-> * metric_name - the name of the metric
+> * `metric_name` - the name of the metric
 
 > Returns:
 
-> * int32 - the selected identifier
+> * `int32` - the selected identifier
 
 ## Lifetime handling
 
