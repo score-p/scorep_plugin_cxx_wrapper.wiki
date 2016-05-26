@@ -1,6 +1,6 @@
 The `scorep_clock` policy is used to get the timer function from Score-P and provide it to the infrastructure.
 
-> Even though this policy is not required, it is highly recommended for every plugin
+> Even though this policy is not required, it is **highly recommended** for every plugin
 
 ## Required methods
 
