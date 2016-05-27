@@ -1,6 +1,6 @@
 The `frequent` policy is used to set the `delta_t` property of the plugin. This property defines, how often the `get_all_values` handler of an [[async]] plugin is called. This policy will set that property to a user defined value.
 
-> This policy is mutually exclusive with the [[post_mortem]] policy.
+> This policy conflicts with the [[post_mortem]] policy.
 
 ## Required methods
 
