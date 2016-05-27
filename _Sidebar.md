@@ -10,6 +10,7 @@
   - [[per_thread]]
   - [[object_id]]
   - [[post_mortem]]
+  - [[frequent]]
   - [[scorep_clock]]
   - [[synchronize]]
 * [[ID Management|object_id]]
