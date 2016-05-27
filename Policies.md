@@ -28,5 +28,6 @@ These policies are auxiliary policies. None of them are required, however they m
 
 * [[object_id]]
 * [[post_mortem]]
+* [[frequent]]
 * [[scorep_clock]]
 * [[synchronize]]
