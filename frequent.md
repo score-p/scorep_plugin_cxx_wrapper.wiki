@@ -2,6 +2,8 @@ The `frequent` policy is used to set the `delta_t` property of the plugin. This 
 
 > This policy conflicts with the [[post_mortem]] policy.
 
+> This policy requires the [[async]] policy.
+
 ## Required methods
 
 ### `static std::uint64_t get_metric_gather_interval()`
