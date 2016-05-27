@@ -6,6 +6,10 @@ The `frequent` policy is used to set the `delta_t` property of the plugin. This 
 
 This method is called during the initialisation of the plugin. It shall return an appropriate value for the `delta_t` property of the plugin.
 
+> Note:
+
+> During the call of this method, the [[scorep_clock]] wasn't set yet. Thus you **MUST NOT** use the `scorep::chromo::measurement_clock`.
+
 > Returns:
 
 > * int64 - the minimal number of ticks between `get_all_values` calls.
