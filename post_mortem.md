@@ -11,3 +11,4 @@ This policy doesn't provide any methods.
 ## See also
 
 * [[async]]
+* [[frequent]]
