@@ -16,7 +16,7 @@ This method is called during the initialisation of the plugin. It shall return a
 
 > Returns:
 
-> * int64 - the minimal number of ticks between `get_all_values` calls.
+> * uint64 - the minimal number of ticks between `get_all_values` calls.
 
 ## Provided methods
 
