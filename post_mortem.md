@@ -2,6 +2,8 @@ The `post_mortem` policy is used to set the `delta_t` property of the plugin. Th
 
 > This policy is conflicts with the [[frequent]] policy.
 
+> This policy requires the [[async]] policy.
+
 ## Required methods
 
 This policy doesn't require any methods.
