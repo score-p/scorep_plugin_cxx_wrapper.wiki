@@ -24,9 +24,7 @@ In order to write a simple plugin with the wrapper, you have to:
 #include <scorep/plugin/plugin.hpp>
 ```
 
-Then you create a `class my_first_plugin`, which inherits from [[the base class|Plugin Base]] `scorep::plugin::base`. The base class
-needs several template arguments. The first argument is your plugin class itself. The following
-template arguments are the used [[policies|Policies]].
+Then you create a class, e.g., `my_first_plugin`, which inherits from [[the base class|Plugin Base]] `scorep::plugin::base`. The base class needs several template arguments. The first argument is your plugin class itself. The following template arguments are the used [[policies|Policies]].
 
 ```c++
 class my_first_plugin
