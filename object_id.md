@@ -38,7 +38,7 @@ This function gets called in [[async]] plugins after the measurement was stopped
 > * h - the handle defined
 > * c - the [[Cursor]] used to write data
 
-### `bool get_optional_value(Handle& h, Proxy& p)`
+### `void get_optional_value(Handle& h, Proxy& p)`
 
 This function gets called for [[sync]] plugins at every enter and leave event.
 
