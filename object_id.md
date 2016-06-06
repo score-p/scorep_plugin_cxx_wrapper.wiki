@@ -51,7 +51,7 @@ This function gets called for [[sync]] plugins at every enter and leave event.
 
 > * bool - signifies, whether a value was written or not
 
-### `void get_current_value(std::int32_t id, Proxy& p)`
+### `void get_current_value(Handle& h, Proxy& p)`
 
 This function gets called for [[sync_strict]] plugins at every enter and leave event.
 
