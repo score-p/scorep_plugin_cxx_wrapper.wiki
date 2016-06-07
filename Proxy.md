@@ -28,4 +28,4 @@ Alias for `void write(T v)`
 
 ### `operator bool()`
 
-Returns whether a values was written or not.
+Returns whether a value was written or not.
