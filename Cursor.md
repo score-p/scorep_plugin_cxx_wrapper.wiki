@@ -9,8 +9,9 @@ std::vector<std::pair<ticks, double>> my_data;
 
 for (auto& data : my_data)
 {
+   // if you have a std::pair you can use the stream operator
    c << data;
-   // or
+   // else you just use write(timestamp, value)
    c.write(data.first, data.second);
 }
 
