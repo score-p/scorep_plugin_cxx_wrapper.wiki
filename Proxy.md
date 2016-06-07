@@ -10,6 +10,12 @@ double my_data;
 p.write(my_data);
 ```
 
+> Note:
+
+> The `write()` and `store()` methods of the proxy are overloaded in such way, that they distinguish between signed and unsigned integers, and float and double values.
+> However, you should absolutely make sure, that the value type of the metric matches with the type of the value, which is written to the proxy.
+
+
 ## Methods
 
 ### `void write(T v)`
