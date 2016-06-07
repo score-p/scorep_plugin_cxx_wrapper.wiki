@@ -11,7 +11,7 @@ This function returns the name of the plugin.
 
 > Returns:
 
-> * string - he name of the plugin
+> * string - the name of the plugin
 
 > Attention:
 >
