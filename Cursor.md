@@ -2,10 +2,9 @@ The cursor is kind of like an iterator known from the STL. It is used to transpo
 
 ## Usage
 
+Suppose you have a `Cursor c`, then you iterate over your data and use the `write()` method of the `Cursor` to write each data point to it.
+
 ```c++
-
-Cursor& c;
-
 std::vector<std::pair<ticks, double>> my_data;
 
 for (auto& data : my_data)
