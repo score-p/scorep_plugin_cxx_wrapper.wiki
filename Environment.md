@@ -43,7 +43,7 @@ This function is a nice wrapper around the C library function `getenv()`.
 
 > * string - the content of the environment variable or `default`
 
-### `std::string get_variable(const std::string& name, const std::string& default_ = "")`
+### `std::string get_variable(const std::string& name, const std::string& default = "")`
 
 The function is a convenience function, which prepends the plugin prefix to the given variable name and returns its value.
 
