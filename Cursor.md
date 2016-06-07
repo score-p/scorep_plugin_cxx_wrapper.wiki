@@ -1,4 +1,4 @@
-The cursor is used to transport data from [[async]] plugins to Score-P.
+The cursor is kind of like an iterator known from the STL. It is used to transport data from [[async]] plugins to Score-P. In contrast to an iterator, the cursor takes care of memory handling for the user.
 
 ## Usage
 
