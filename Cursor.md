@@ -17,6 +17,11 @@ for (auto& data : my_data)
 
 ```
 
+> Note:
+
+> The `write()` method of the cursor is overloaded in such way, that it distinguishes between signed and unsigned integers, and float and double  values.
+> However, you should absolutely make sure, that the value type of the metric matches with the type of the value, which is written to the cursor.
+
 ## Methods
 
 ### `void resize(std::size_t new_size)`
