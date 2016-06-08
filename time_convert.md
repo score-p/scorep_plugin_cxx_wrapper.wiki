@@ -65,6 +65,7 @@ Sets one synchronisation point.
 
 > Note:
 > * This function can only be used, after the [[clock function handler|scorep_clock]] was called from the plugin interface.
+> * The sequence of function argument evaluation is undefined in the C++ standard. Thus the compiler is free to reorder the evaluation of the arguments. 
 
 ### `bool is_synchronized()`
 
