@@ -15,3 +15,7 @@ The `scorep::chromo::measurement_clock` is a clock equivalent to `std::chrono::s
 >
 > This clock can only be used, after the clock function handler was called from the plugin interface.
 > This is especially **not** the case in the constructor of the plugin, i.e., you **cannot** use this in the constructor.
+
+## Conversion
+
+If you have external data with another clock, you may need to convert the timestamps between the different clocks. Clocks may differ in their epoch and their resolution. For this common task, you can use the class [[scorep::chrono::time_convert|time_convert]].
