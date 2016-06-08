@@ -14,9 +14,9 @@ First two synchronisation time points have to be set.
 
 ```
 time_convert convert;
-convert.synchronization_point(local_start, scorep_start);
+convert.synchronization_point();
 // same time later...
-convert.synchronization_point(local_stop, scorep_stop);
+convert.synchronization_point();
 ```
 
 And then, the `to_ticks()` function is used to convert times.
