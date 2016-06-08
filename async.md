@@ -16,15 +16,6 @@ This method gets called, when the measurement should be started.
 
 This method gets called, when the measurement should be stopped.
 
-### `void synchronize(bool is_responsible, SCOREP_MetricSynchronizationMode mode)`
-
-This method gets called to synchronise the time between the plugin, Score-P and the measurement.
-
-> Arguments:
-
-> * is_responsible - signalises, whether the thread is used responsible to do the time synchronisation, e.g. master thread
-> * mode - gives a hint, the the synchronisation is called
-
 ### `void get_all_values(std::int32_t id, Cursor& c)`
 
 This function gets called, after the measurement was stopped, or after [[delta_t|post_mortem]] ticks.
@@ -33,6 +24,17 @@ This function gets called, after the measurement was stopped, or after [[delta_t
 
 > * id - the id returned to Score-p in `add_counter()` (See [[Base|Plugin Base]])
 > * c - the [[Cursor]] used to write data
+
+## Optional methods
+
+### `void synchronize(bool is_responsible, SCOREP_MetricSynchronizationMode mode)`
+
+This method gets called to synchronise the time between the plugin, Score-P and the measurement.
+
+> Arguments:
+
+> * is_responsible - signalises, whether the thread is used responsible to do the time synchronisation, e.g. master thread
+> * mode - gives a hint, the the synchronisation is called
 
 ## Provided methods
 
