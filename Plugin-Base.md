@@ -16,7 +16,10 @@ The base class needs several template arguments. The first argument is your plug
 ```c++
 class my_first_plugin
   : public scorep::plugin::base<my_first_plugin, Policies...>
+{};
 ```
+
+You then proceed with defining all required methods.
 
 ## Defining methods
 
