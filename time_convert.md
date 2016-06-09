@@ -13,7 +13,7 @@ The usage of `time_convert` is parted into to two pieces.
 First two synchronisation time points have to be set.
 
 ```
-time_convert convert;
+scorep::chrono::time_convert<> convert;
 convert.synchronization_point();
 // same time later...
 convert.synchronization_point();
