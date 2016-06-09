@@ -23,8 +23,8 @@ You then proceed with defining all required methods.
 
 ## Defining methods
 
-Most policies requires the plugin class to define a specific set of methods with a certain signature.
-For details, refer to the appropriate [[policy|Policies]].
+The base class and most policies requires that the plugin class defines a specific set of methods with a certain signature.
+For details, see below and refer to the appropriate [[policy|Policies]].
 This will be checked with the help of several `static_assert`.
 
 ## Required methods
