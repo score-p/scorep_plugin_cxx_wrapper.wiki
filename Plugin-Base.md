@@ -9,6 +9,15 @@ Every following argument is a [[policy|Policies]].
 The policies influence the type and behaviour of the plugin.
 See [[Policies]].
 
+## Usage
+
+The base class needs several template arguments. The first argument is your plugin class itself. The following template arguments are the used [[policies|Policies]].
+
+```c++
+class my_first_plugin
+  : public scorep::plugin::base<my_first_plugin, Policies...>
+```
+
 ## Defining methods
 
 Most policies requires the plugin class to define a specific set of methods with a certain signature.
@@ -54,4 +63,4 @@ There **must not** be more than one instance of a plugin class.
 
 > It is guaranteed, that exceptions inherited from `std::exception` won't leave the C++ wrapper.
 
-If you encounter any errors in the your implemented methods, you're encouraged to throw exceptions. The wrapper will catch any exception - which inherit from `std::exception` - print them with the logging and report the error to Score-P, if possible.
+If you encounter any errors in the your implemented methods, you're encouraged to throw exceptions. The wrapper will catch any exception - which inherit from `std::exception` - print them with the logging and report the error to Score-P, if applicable.
