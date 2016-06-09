@@ -25,7 +25,10 @@ You then proceed with defining all required methods.
 
 The base class and most policies requires that the plugin class defines a specific set of methods with a certain signature.
 For details, see below and refer to the appropriate [[policy|Policies]].
-This will be checked with the help of several `static_assert`.
+
+> Note:
+
+> * All required methods will be checked with the help of several `static_assert`. This means, you get errors at compile time, if a method is missing.
 
 ## Required methods
 
