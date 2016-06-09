@@ -37,8 +37,7 @@ The exponent of the metric values.
 ## Methods
 
 
-### metric_property(std::string name, std::string description = "", std::string unit = "")
-
+### `metric_property(std::string name, std::string description = "", std::string unit = "")`
 ### `metric_proprty& absolute_point()`
 ### `metric_proprty& absolute_last()`
 ### `metric_proprty& absolute_next()`
