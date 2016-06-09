@@ -49,7 +49,7 @@ The extended constructor, which takes two synchronisations points as parameters.
 
 This is equal to:
 ```
-time_convert convert;
+time_convert<> convert;
 convert.synchronization_point(local_start, scorep_start);
 convert.synchronization_point(local_stop, scorep_stop);
 ```
