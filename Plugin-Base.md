@@ -70,3 +70,6 @@ There **must not** be more than one instance of a plugin class.
 > It is guaranteed, that exceptions inherited from `std::exception` won't leave the C++ wrapper.
 
 If you encounter any errors in the your implemented methods, you're encouraged to throw exceptions. The wrapper will catch any exception - which inherit from `std::exception` - print them with the logging and report the error to Score-P, if applicable.
+
+> Note:
+> * Though, it's guaranteed, that an exception will never leave the C++ wrapper, not all plugin handler functions allow to propagate errors to Score-P. Thus, the instrumented application and therefore Score-P will still continue to make calls into the plugin. The plugin should always keep a defined state, in which it is okay, to handle further calls.
