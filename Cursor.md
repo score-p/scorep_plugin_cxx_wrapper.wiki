@@ -59,3 +59,8 @@ Returns the amount of stored data points.
 ### `bool in_range(scorep::chrono::ticks t)`
 
 Checks whether the given time point in ticks is in the temporal range of the measurement
+
+## See also
+
+* [[async]]
+* [[Proxy]]
