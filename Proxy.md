@@ -28,8 +28,14 @@ Alias for `void write(T v)`
 
 > Note:
 
-> For symmetry reasons, you are encouraged to use `void write(T v)` instead of this alias function.
+> For symmetry reasons with [[Cursor]], you are encouraged to use `void write(T v)` instead of this alias function.
 
 ### `operator bool()`
 
 Returns whether a value was written or not.
+
+## See also
+
+* [[sync]]
+* [[sync_strict]]
+* [[Cursor]]
