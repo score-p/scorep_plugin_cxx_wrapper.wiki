@@ -36,6 +36,8 @@ For details, see below and refer to the appropriate [[policy|Policies]].
 
 This method is used to expand possible metric. The method should return a list of [[metric properties|metric_property]]. The idea here is, that `metric_parse` can contain wildcards or certain metrics imply the presence of other metrics. In such cases, you need to return more than one [[metric_property]].
 
+> Note: You may find the class [[matcher]] helpful, when implementing this method.
+
 > Arguments:
 
 > * `metric_parse` - a string representing a possible set of metrics
@@ -73,3 +75,7 @@ If you encounter any errors in the your implemented methods, you're encouraged t
 
 > Note:
 > * Though, it's guaranteed, that an exception will never leave the C++ wrapper, not all plugin handler functions allow to propagate errors to Score-P. Thus, the instrumented application and therefore Score-P will still continue to make calls into the plugin. The plugin should always keep a defined state, in which it is okay, to handle further calls.
+
+## See also
+
+* [[matcher]]
