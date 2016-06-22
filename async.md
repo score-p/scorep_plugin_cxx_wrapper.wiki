@@ -16,7 +16,7 @@ This method gets called, when the measurement should be started.
 
 This method gets called, when the measurement should be stopped.
 
-### `template <Cursor> void get_all_values(std::int32_t id, Cursor& c)`
+### `template <class Cursor> void get_all_values(std::int32_t id, Cursor& c)`
 
 This function gets called, after the measurement was stopped, or after [[delta_t|post_mortem]] ticks.
 
