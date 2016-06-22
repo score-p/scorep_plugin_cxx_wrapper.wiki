@@ -17,6 +17,21 @@ There are six different severity levels; In descending order, these are:
 
 Any logged messages will be filtered by their severity. The level of severity needed to show a message is read from the [[Environment]] using the expanded variable `VERBOSE`. If this variable is not set, the required severity is set to `WARN`. If the variable is set, its content is read for a valid severity level. If that fails, the required severity is set to `INFO`.
 
+### Compile time filtering
+
+The used logging infrastructure can also filter messages at compile time. The minimum required severity can be adjusted with the CMake variable `MIN_LOG_LEVEL`. By default this is dependant on the used build type. For `DEBUG`, `trace` is used, otherwise `debug` is used. If your not using CMake, you have to define `NITRO_LOG_MIN_SEVERITY`. Possible values are: 
+
+* `fatal`
+* `error`
+* `warn`
+* `info`
+* `debug`
+* `trace`
+
+> Note: 
+
+> As this is a compile time filtering, the filtering cannot be changed to something lower, than the value used for compile time filtering.
+
 ## Create a logging output
 
 In order to have the needed definitions, you need to include the header `scorep/plugin/log.hpp`. That declares the class `scorep::plugin::log::logging`. This class has a static function for each severity level, which can be used to log a message like that.
