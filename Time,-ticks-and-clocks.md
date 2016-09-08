@@ -9,12 +9,18 @@ As the exact unit, pace and origin of the clock given by Score-P is undefined, t
 
 ## Clock
 
-The `scorep::chromo::measurement_clock` is a clock equivalent to `std::chrono::steady_clock`. It provides a `now()` method which returns `scorep::chrono::ticks`.
+The `scorep::chrono::measurement_clock` is a clock equivalent to `std::chrono::steady_clock`. It provides a `now()` method which returns `scorep::chrono::ticks`.
 
 > Note:
 >
 > This clock can only be used, after the clock function handler was called from the plugin interface.
 > This is especially **not** the case in the constructor of the plugin, i.e., you **cannot** use this in the constructor.
+
+### Example
+
+```c++
+auto start_timepoint = scorep::chrono::measurement_clock::now();
+```
 
 ## Conversion
 
