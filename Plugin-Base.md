@@ -32,7 +32,7 @@ For details, see below and refer to the appropriate [[policy|Policies]].
 
 ## Required methods
 
-### `std::vector<scorep::plugin::metric_property> get_metric_info(const std::string& metric_parse)`
+### `std::vector<scorep::plugin::metric_property> get_metric_properties(const std::string& metric_parse)`
 
 This method is used to expand possible metric. The method should return a list of [[metric properties|metric_property]]. The idea here is, that `metric_parse` can contain wildcards or certain metrics imply the presence of other metrics. In such cases, you need to return more than one [[metric_property]].
 You may find the class [[matcher]] helpful, when implementing this method.
