@@ -1,5 +1,10 @@
 The `object_id` policy is used to improve the handling of id and event names.
 
+> Note:
+
+> While the `object_id` policy is really useful in some cases, it can't cover all cases.
+> Thus you may have to resort to manual ID handling.
+
 ## Usage
 
 The `object_id` policy requires the type of the handle as a template parameter. But, every policy is already a class template. Therefore, you need to do some sort of partial instantiation. This is done with a using declaration.
