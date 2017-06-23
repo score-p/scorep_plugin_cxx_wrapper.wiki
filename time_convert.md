@@ -1,5 +1,5 @@
-This class is used to convert timestamps from any clock to timestamps from the measurement clock.
-An linear model is used to convert from the given clock to the measurement clock.
+This class is used to convert timestamps from any clock to score-p measurement clock timestamps.
+A linear model is used to convert from the given clock to the measurement clock.
 Therefore the class needs exactly two synchronisation points.
 
 > Note:
