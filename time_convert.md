@@ -14,9 +14,9 @@ First two synchronisation time points have to be set.
 
 ```
 scorep::chrono::time_convert<> convert;
-convert.synchronization_point();
+convert.synchronize_point();
 // same time later...
-convert.synchronization_point();
+convert.synchronize_point();
 ```
 
 And then, the `to_ticks()` function is used to convert times.
@@ -41,7 +41,7 @@ auto reference_interval = convert.to_ticks(std::chrono::seconds(42));
 The default constructor.
 
 > Note: 
-> * Requires, that `synchronisation_point()` is called twice before the usage of `to_ticks()`
+> * Requires, that `synchronize_point()` is called twice before the usage of `to_ticks()`
 
 ### `time_convert(local_time_point_t local_start, local_time_point_t local_stop, scorep::chrono::ticks scorep_start, scorep::chrono::ticks scorep_stop)`
 
@@ -50,8 +50,8 @@ The extended constructor, which takes two synchronisations points as parameters.
 This is equal to:
 ```
 time_convert<> convert;
-convert.synchronization_point(local_start, scorep_start);
-convert.synchronization_point(local_stop, scorep_stop);
+convert.synchronize_point(local_start, scorep_start);
+convert.synchronize_point(local_stop, scorep_stop);
 ```
 
 ### `void synchronize_point(local_time_point_t local_tp = Clock::now(), scorep::chrono::ticks scorep_tp = measurement_clock::now())`
