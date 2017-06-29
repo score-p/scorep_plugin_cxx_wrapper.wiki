@@ -18,7 +18,7 @@ for (auto& data : my_data)
 ```
 
 > Note:
-
+>
 > The `write()` method of the cursor is overloaded in such way, that it distinguishes between signed and unsigned integers, and float and double  values.
 > However, you should absolutely make sure, that the value type of the metric matches with the type of the value, which is written to the cursor.
 
@@ -33,7 +33,7 @@ Resizes the underlaying vector to `new_size`.
 Writes (t,v) data point to the underlying data structure
 
 > Note:
-
+>
 > In contrast to `void store(chrono::ticks t, T v)` it also checks, whether (t,v) is in the temporal range of the measurement and it calls `void resize(std::size_t)` if appropriate.
 
 ### `void write(std::pair<chrono::ticks, T> p)`
