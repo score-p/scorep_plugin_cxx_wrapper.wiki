@@ -11,7 +11,7 @@ The difference between the [[sync]] policy and the [[sync_strict]] policy is, th
 This function gets called at every enter and leave event.
 
 > Arguments:
-
+>
 > * id - the id returned to Score-p in `add_counter()` (See [[Base|Plugin Base]])
 > * p - the [[Proxy]] used to write data
 
