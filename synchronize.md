@@ -9,7 +9,7 @@ The `synchronize` policy is used to provide a synchronize handler for non-[[asyn
 This method gets called to synchronise the time between the plugin, Score-P and the measurement.
 
 > Arguments:
-
+>
 > * is_responsible - signalises, whether the thread is used responsible to do the time synchronisation, e.g. master thread
 > * mode - gives a hint, the the synchronisation is called
 
