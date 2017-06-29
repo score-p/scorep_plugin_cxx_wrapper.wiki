@@ -63,7 +63,7 @@ Signifies that the metric represented by the given handle, should be recorded on
 
 ### `template <class Cursor> void get_all_values(Handle& h, Cursor& c)`
 
-This function gets called in [[async]] plugins after the measurement was stopped, or after [[delta_t|post_mortem]] ticks.
+This function gets called in [[async]] plugins after the measurement was stopped, or after [[delta_t|frequent]] ticks.
 
 > Arguments:
 >
