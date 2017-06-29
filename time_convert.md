@@ -83,3 +83,10 @@ Converts the given chrono `time_point` or `duration` to [[ticks|Time, ticks and 
 
 > Returns:
 > * ticks - the resulting ticks
+
+### `duration duration()`
+
+Returns the time between the two synchronization points as a duration of the given clock. This duration can be converted to [[ticks|Time, ticks and clocks]] with the `to_ticks()` method.
+
+> Returns:
+> * duration - the duration in local time
