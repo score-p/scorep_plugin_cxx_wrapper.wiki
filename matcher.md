@@ -21,7 +21,7 @@ std::cout << simple_pattern_matcher("House") << std::endl; // returns false
 Construct with pattern. The given pattern will be used to match against it.
 
 > Arguments:
-
+>
 > * pattern - the used pattern to match
 
 ### `bool operator()(std::string input)`
@@ -29,9 +29,9 @@ Construct with pattern. The given pattern will be used to match against it.
 Tries to match `input` against the set pattern.
 
 > Arguments:
-
+>
 > * input - the string, which will be matched against the pattern
 
 > Returns:
-
+>
 > * bool - true, if input matches the pattern, otherwise false
