@@ -34,7 +34,7 @@ During the call to `get_metric_properties`, you have to make an handle for each 
 
 ## Methods
 
-### template <typename ...Args> Handle& make_handle(const std::string& name, Args&&... args)
+### `template <typename ...Args> Handle& make_handle(const std::string& name, Args&&... args)`
 
 Creates a new handle object using the provided `args` and registers it under the given `name`.
 
