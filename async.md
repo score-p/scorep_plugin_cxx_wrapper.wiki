@@ -21,7 +21,7 @@ This method gets called, when the measurement should be stopped.
 This function gets called, after the measurement was stopped, or after [[delta_t|post_mortem]] ticks.
 
 > Arguments:
-
+>
 > * id - the id returned to Score-p in `add_counter()` (See [[Base|Plugin Base]])
 > * c - the [[Cursor]] used to write data
 
@@ -32,7 +32,7 @@ This function gets called, after the measurement was stopped, or after [[delta_t
 This method gets called to synchronise the time between the plugin, Score-P and the measurement.
 
 > Arguments:
-
+>
 > * is_responsible - signalises, whether the thread is used responsible to do the time synchronisation, e.g. master thread
 > * mode - gives a hint, the the synchronisation is called
 
