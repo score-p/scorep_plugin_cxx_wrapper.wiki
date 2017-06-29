@@ -59,6 +59,7 @@ convert.synchronize_point(local_stop, scorep_stop);
 Sets one synchronisation point.
 
 > Arguments:
+>
 > local_tp - a time point of the given clock
 > scorep_tp - the equivalent time point like `local_tp`, but in measurement clock ticks
 
