@@ -9,7 +9,7 @@ These functions are used to determine the name and the prefix of the plugin.
 This function returns the name of the plugin.
 
 > Returns:
-
+>
 > * string - the name of the plugin
 
 > Attention:
@@ -22,7 +22,7 @@ This function returns the name of the plugin.
 This function returns the prefix used for environment variables. It uses the plugin name.
 
 > Returns:
-
+>
 > * string - the plugin prefix
 
 ## Environment variables
@@ -34,13 +34,13 @@ There are two functions, which gives access to environment variables.
 This function is a nice wrapper around the C library function `getenv()`.
 
 > Arguments:
-
+>
 > * name - the name of the variable
 > * default - the default value, if the variable wasn't set in the environment
 > * global - if this is true, than the name will be used as given for the variable lookup, otherwise the name will be passed through `environment_variable::name()`
 
 > Returns:
-
+>
 > * string - the content of the environment variable or `default`
 
 ### `std::string environment_variable::name(const std::string& name)`
@@ -48,9 +48,9 @@ This function is a nice wrapper around the C library function `getenv()`.
 The function returns the prefixed environment variable name of the given variable.
 
 > Arguments:
-
+>
 > * name -  the name of the variable
 
 > Returns:
-
+>
 > * string - the prefixed variable name
