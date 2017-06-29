@@ -27,7 +27,7 @@ The base class and most policies requires that the plugin class defines a specif
 For details, see below and refer to the appropriate [[policy|Policies]].
 
 > Note:
-
+>
 > * All required methods will be checked with the help of several `static_assert`. This means, you get errors at compile time, if a method is missing.
 
 ## Required methods
@@ -38,11 +38,11 @@ This method is used to expand possible metric. The method should return a list o
 You may find the class [[matcher]] helpful, when implementing this method.
 
 > Arguments:
-
+>
 > * `metric_parse` - a string representing a possible set of metrics
 
 > Returns:
-
+>
 > * `vector<metric_property>` -  a list of all identified metrics 
 
 ### `int32_t add_metric(const std::string& metric_name)`
@@ -51,11 +51,11 @@ Signifies, that the metric represented by the given name should be recorded on t
 The return value is an unique identifier for the given metric.
 
 > Arguments:
-
+>
 > * `metric_name` - the name of the metric
 
 > Returns:
-
+>
 > * `int32` - the selected identifier
 
 ## Lifetime handling
