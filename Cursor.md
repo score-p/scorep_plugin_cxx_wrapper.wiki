@@ -28,6 +28,11 @@ for (auto& data : my_data)
 
 Resizes the underlaying vector to `new_size`.
 
+After calling this function, the following is true:
+```c++
+new_size == size() and capacity() == size()
+```
+
 ### `void write(chrono::ticks t, T v)`
 
 Writes (t,v) data point to the underlying data structure
