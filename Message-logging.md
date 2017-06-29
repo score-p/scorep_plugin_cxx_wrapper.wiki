@@ -30,7 +30,7 @@ The used logging infrastructure can also filter messages at compile time. The mi
 
 > Note: 
 >
-> As this is a compile time filtering, the verbosity cannot be raised to something more, than the value used for compile time filtering.
+> As this is a compile time filtering, the verbosity cannot be raised to something more than the value used for compile time filtering at runtime.
 
 ## Create a logging output
 
