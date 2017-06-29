@@ -29,7 +29,7 @@ The used logging infrastructure can also filter messages at compile time. The mi
 * `trace`
 
 > Note: 
-
+>
 > As this is a compile time filtering, the filtering cannot be changed to something lower, than the value used for compile time filtering.
 
 ## Create a logging output
