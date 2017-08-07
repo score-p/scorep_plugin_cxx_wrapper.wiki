@@ -38,28 +38,28 @@ The exponent of the metric values.
 
 
 ### `metric_property(std::string name, std::string description = "", std::string unit = "")`
-### `metric_proprty& absolute_point()`
-### `metric_proprty& absolute_last()`
-### `metric_proprty& absolute_next()`
-### `metric_proprty& accumulated_point()`
-### `metric_proprty& accumulated_last()`
-### `metric_proprty& accumulated_next()`
-### `metric_proprty& accumulated_start()`
-### `metric_proprty& relative_point()`
-### `metric_proprty& relative_last()`
-### `metric_proprty& relative_next()`
-### `metric_proprty& value_double()`
-### `metric_proprty& value_int()`
-### `metric_proprty& value_uint()`
-### `metric_proprty& decimal()`
+### `metric_property& absolute_point()`
+### `metric_property& absolute_last()`
+### `metric_property& absolute_next()`
+### `metric_property& accumulated_point()`
+### `metric_property& accumulated_last()`
+### `metric_property& accumulated_next()`
+### `metric_property& accumulated_start()`
+### `metric_property& relative_point()`
+### `metric_property& relative_last()`
+### `metric_property& relative_next()`
+### `metric_property& value_double()`
+### `metric_property& value_int()`
+### `metric_property& value_uint()`
+### `metric_property& decimal()`
 
 Sets the base to 10.
 
-### `metric_proprty& binary()`
+### `metric_property& binary()`
 
 Sets the base to 2.
 
-### `metric_proprty& value_exponent(int64_t)`
+### `metric_property& value_exponent(int64_t)`
 
 Sets the exponent to the given value.
 
