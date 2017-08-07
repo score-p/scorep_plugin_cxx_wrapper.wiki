@@ -52,7 +52,17 @@ The exponent of the metric values.
 ### `metric_proprty& value_int()`
 ### `metric_proprty& value_uint()`
 ### `metric_proprty& decimal()`
+
+Sets the base to 10.
+
 ### `metric_proprty& binary()`
+
+Sets the base to 2.
+
+### `metric_proprty& value_exponent(int64_t)`
+
+Sets the exponent to the given value.
+
 
 ## Base and exponent
 
