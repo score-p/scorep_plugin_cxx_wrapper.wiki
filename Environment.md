@@ -54,3 +54,8 @@ The function returns the prefixed environment variable name of the given variabl
 > Returns:
 >
 > * string - the prefixed variable name
+
+
+## See also
+
+- [[Multiple translation units]]
