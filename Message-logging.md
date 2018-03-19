@@ -47,3 +47,7 @@ Of course, it may be useful to create an alias for that long name.
 using scorep::plugin::log::logging;
 logging::info() << "This is way shorter.";
 ```
+
+## See also
+
+- [[Multiple translation units]]
