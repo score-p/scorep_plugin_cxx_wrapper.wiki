@@ -1,4 +1,4 @@
-The **Score-P Plugin C++ wrapper** provides an interface to create metric plugins for the [Score-P](http://scorep.org) measurement environment. Such plugins allows to add arbitrary measurement and system data to traces of executions of instrumented applications.
+The **Score-P Plugin C++ wrapper** provides an interface to create metric plugins for the [Score-P](http://scorep.org) measurement environment. Such plugins allow adding arbitrary measurement and system data to traces of executions of instrumented applications.
 
 
 ## Prerequisites
@@ -47,4 +47,4 @@ name of the `.so` library for your plugin, e.g., `libmy_first_plugin.so` matches
 SCOREP_METRIC_PLUGIN_CLASS(my_first_plugin, "my_first")
 ```
 
-The plugin name determines the output added, when a message is [[logged|Message logging]], and the prefix for [[environment variables|Environment]].
+The plugin name determines the output added when a message is [[logged|Message logging]], and the prefix for [[environment variables|Environment]].
