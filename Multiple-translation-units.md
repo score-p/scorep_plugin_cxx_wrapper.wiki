@@ -3,3 +3,8 @@ You can use multiple translations units just fine. However, you have to make sur
 ```
   scorep::plugin::name() = "YOUR_PLUGIN_NAME";
 ```
+
+### What depends on the proper initialization?
+
+- [[Message logging]]
+- [[Environment]]
